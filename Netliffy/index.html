@@ -201,6 +201,18 @@
             transform: translateY(-3px);
         }
 
+        .edu-table-wrap { overflow-x: auto; }
+        .edu-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+        .edu-table th { text-align: left; color: var(--muted); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 12px 16px; border-bottom: 1px solid var(--border, rgba(128,128,128,.3)); }
+        .edu-table td { padding: 16px; border-bottom: 1px solid var(--border, rgba(128,128,128,.2)); color: var(--muted); vertical-align: top; }
+        .edu-table td:first-child { color: var(--text); font-weight: 600; }
+        @media (max-width: 640px) {
+            .edu-table thead { display: none; }
+            .edu-table, .edu-table tbody, .edu-table tr, .edu-table td { display: block; }
+            .edu-table tr { padding: 12px 0; border-bottom: 1px solid rgba(128,128,128,.25); }
+            .edu-table td { border: 0; padding: 4px 16px; }
+            .edu-table td::before { content: attr(data-label) ": "; color: var(--muted); font-size: 12px; }
+        }
         .tag {
             font-family: 'JetBrains Mono', monospace;
             font-size: 11px;
@@ -1652,8 +1664,8 @@
                     <h2 class="section-title reveal">I'm Devanshu Patil. I build from Maharashtra, India, where I
                         shape the digital future.</h2>
                     <p class="reveal">I am a self-driven, career-oriented software developer specializing in full-stack
-                        web development and open-source, with a Bachelor of Science from Sant Gadge Baba Amravati
-                        University.</p>
+                        web development and open-source, with a B.Sc. in Computer Science (2026, 8.78 CGPA) from Sant Gadge
+                        Baba Amravati University, now pursuing an MCA.</p>
                     <p class="reveal">My expertise lies in building interactive applications end to end — primarily
                         working with technologies like JavaScript, TypeScript, React, and Node.js.</p>
                     <p class="reveal">I strongly believe in continuous learning and improving myself, so I try my best
@@ -1674,7 +1686,7 @@
                         <img src="closeup.jpeg" alt="Devanshu Patil" />
                     </div>
                     <div class="about-actions">
-                        <a href="https://drive.google.com/file/d/14LBT5_WRk6RmqMAeOVCxa-sVZN3g0iFy/view?usp=drive_link"
+                        <a href="Devanshu%20Patil.pdf"
                             target="_blank" class="resume-btn">
                             View Résumé
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1683,7 +1695,7 @@
                                 <line x1="10" y1="14" x2="21" y2="3" />
                             </svg>
                         </a>
-                        <a href="https://drive.google.com/uc?export=download&id=14LBT5_WRk6RmqMAeOVCxa-sVZN3g0iFy"
+                        <a href="Devanshu%20Patil.pdf" download="Devanshu Patil - Resume.pdf"
                             class="download-btn" aria-label="Download Résumé">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
@@ -1712,82 +1724,36 @@
             <p class="section-sub reveal" style="margin-bottom:48px">Across the full stack — from database to dashboard,
                 frontend to DevOps.</p>
             <div class="skills-grid">
-
                 <div class="glass skill-card reveal">
-                    <span class="skill-icon">🤖</span>
-                    <div class="skill-name">AI & Developer Tools</div>
-                    <div class="skill-bar-bg">
-                        <div class="skill-bar" style="width:0%" data-width="82%"></div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">Claude AI</span><span class="tag">ChatGPT</span><span
-                            class="tag">Gemini</span><span class="tag">Perplexity</span>
-                    </div>
+                    <span class="skill-icon">💻</span>
+                    <div class="skill-name">Languages</div>
+                    <div class="skill-tags"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">C</span><span class="tag">HTML5</span><span class="tag">CSS3</span></div>
                 </div>
-
                 <div class="glass skill-card reveal">
                     <span class="skill-icon">🎨</span>
-                    <div class="skill-name">Frontend Engineering</div>
-                    <div class="skill-bar-bg">
-                        <div class="skill-bar" style="width:0%" data-width="93%"></div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">React.js</span><span class="tag">JavaScript</span><span
-                            class="tag">TypeScript</span><span class="tag">Redux</span><span
-                            class="tag">HTML/CSS</span><span class="tag">Tailwind</span><span class="tag">Vite</span>
-                    </div>
+                    <div class="skill-name">Frontend</div>
+                    <div class="skill-tags"><span class="tag">React</span><span class="tag">Redux</span><span class="tag">Tailwind CSS</span><span class="tag">Vite</span></div>
                 </div>
-
                 <div class="glass skill-card reveal">
                     <span class="skill-icon">⚙️</span>
-                    <div class="skill-name">Backend Development</div>
-                    <div class="skill-bar-bg">
-                        <div class="skill-bar" style="width:0%" data-width="87%"></div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">Spring
-                            Boot</span><span class="tag">Java/C</span><span class="tag">REST APIs</span><span
-                            class="tag">OAuth/JWT</span>
-                    </div>
+                    <div class="skill-name">Backend</div>
+                    <div class="skill-tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">OAuth</span></div>
                 </div>
-
                 <div class="glass skill-card reveal">
                     <span class="skill-icon">🗄️</span>
-                    <div class="skill-name">Database Architecture</div>
-                    <div class="skill-bar-bg">
-                        <div class="skill-bar" style="width:0%" data-width="84%"></div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span
-                            class="tag">SQLite</span><span class="tag">Supabase</span>
-                    </div>
+                    <div class="skill-name">Databases</div>
+                    <div class="skill-tags"><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">SQLite</span><span class="tag">Supabase</span></div>
                 </div>
-
                 <div class="glass skill-card reveal">
                     <span class="skill-icon">☁️</span>
-                    <div class="skill-name">DevOps & Cloud</div>
-                    <div class="skill-bar-bg">
-                        <div class="skill-bar" style="width:0%" data-width="74%"></div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">Docker</span><span class="tag">Git/GitHub</span><span
-                            class="tag">CI/CD</span><span class="tag">GCP</span><span class="tag">Netlify</span><span
-                            class="tag">Vercel</span>
-                    </div>
+                    <div class="skill-name">Cloud &amp; DevOps</div>
+                    <div class="skill-tags"><span class="tag">Docker</span><span class="tag">Google Cloud (GCP)</span><span class="tag">GitHub Actions (CI/CD)</span><span class="tag">Netlify</span><span class="tag">Vercel</span></div>
                 </div>
-
                 <div class="glass skill-card reveal">
-                    <span class="skill-icon">🖥️</span>
-                    <div class="skill-name">Desktop & Extensions</div>
-                    <div class="skill-bar-bg">
-                        <div class="skill-bar" style="width:0%" data-width="88%"></div>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="tag">Electron</span><span class="tag cyan">Chrome Ext</span><span
-                            class="tag cyan">Firefox Ext</span>
-                    </div>
+                    <span class="skill-icon">🛠️</span>
+                    <div class="skill-name">Tools</div>
+                    <div class="skill-tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Electron</span><span class="tag">Chrome/Firefox extensions</span></div>
                 </div>
-
             </div>
         </div>
     </section>
@@ -1832,12 +1798,9 @@
                     <div class="proj-body">
                         <div class="proj-icon">⏱️</div>
                         <h4 class="proj-title">TimeStream</h4>
-                        <p class="proj-desc">An open-source desktop app that silently tracks everything you learn and
-                            build — GitHub visits, YouTube tutorials, AI sessions — and turns it into a beautiful daily
-                            insights dashboard. 100% local, zero cloud, zero tracking.</p>
+                        <p class="proj-desc">An open-source desktop app plus browser extension that records what a developer learns — GitHub pages, YouTube tutorials and AI chats — so it can be found again in seconds. Scores videos to keep only educational ones, with a timeline, analytics dashboard and full-text search. All data stays on your computer: no server, no account, no tracking.</p>
                         <div class="proj-footer" style="flex-direction:column; align-items:flex-start; gap:12px;">
-                            <div class="proj-techs">Electron · Node.js · SQLite · Chrome Extension · Vanilla JS · GitHub
-                                Actions</div>
+                            <div class="proj-techs">Electron · JavaScript · Tailwind CSS · SQLite · Chrome/Firefox Extension · GitHub Actions</div>
                             <div style="display:flex;gap:8px;">
                                 <a href="https://timestream.netlify.app/" target="_blank" rel="noopener"
                                     class="proj-btn primary" style="padding:6px 14px;font-size:12px;">🚀 Live Demo</a>
@@ -1853,10 +1816,9 @@
                     <div class="proj-body">
                         <div class="proj-icon">🎓</div>
                         <h4 class="proj-title">Online Learning Platform</h4>
-                        <p class="proj-desc">Role-based dashboards, JWT authentication, course management, attendance
-                            tracking, and LLM-powered question extraction.</p>
+                        <p class="proj-desc">Separate logins for students, teachers and admins. Teachers upload a PDF or image of a question paper and AI turns it into ready-to-use online questions, replacing hours of manual typing. Includes JWT login, course management and a progress dashboard.</p>
                         <div class="proj-footer" style="flex-direction:column; align-items:flex-start; gap:12px;">
-                            <div class="proj-techs">React · Node.js · PostgreSQL · Docker · GCP</div>
+                            <div class="proj-techs">React · Node.js · Express.js · PostgreSQL · JWT · Docker · Google Cloud</div>
                             <div style="display:flex;gap:8px;">
                                 <a href="https://github.com/devanshupatil/Online-Learning-Portal" target="_blank"
                                     rel="noopener" class="proj-btn outline" style="padding:6px 14px;font-size:12px;">📂
@@ -1925,46 +1887,18 @@
             <div class="exp-layout">
                 <!-- LEFT: Timeline -->
                 <div class="timeline exp-timeline" id="exp-timeline">
-                    <div class="tl-item reveal" data-exp-label="SPCL Infotech Services Pvt. Ltd." data-exp-link="Certificates/SPCL.png" data-exp-footer="Certificate · Full Stack Web Developer Trainee">
+                    <div class="tl-item reveal" data-exp-label="SPCL Infotech Services Pvt. Ltd." data-exp-link="Certificates/SPCL.png" data-exp-footer="Certificate · Software Developer Trainee (Full Stack)">
                         <div class="tl-track"><div class="tl-progress"></div></div>
                         <div class="tl-year">FEB 2026 — MAY 2026</div>
-                        <div class="tl-title">Full Stack Web Developer Trainee — SPCL Infotech Services Pvt. Ltd. · Full-time<span class="tl-cert-badge" title="View certificate">🏅 Certificate</span></div>
-                        <div class="tl-desc">Delivering full-stack web development projects as part of a structured
-                            training programme at SPCL Infotech. Completed <strong style="color:var(--text)">6
-                                end-to-end assignments</strong> covering UI/UX design, responsive layouts, form
-                            validation, data visualization, and deployment — all tracked via GitHub with proper
-                            version control.
-                            <br /><br />
-                            <strong style="color:var(--text)">Key Projects Delivered:</strong>
-                            <ul style="margin-top:8px;margin-left:16px;line-height:2;color:inherit;">
-                                <li>🗂️ <strong style="color:var(--text)">Personal Portfolio Website</strong> —
-                                    Responsive, animated portfolio with interactive elements &amp; contact form.
-                                </li>
-                                <li>🏨 <strong style="color:var(--text)">Hotel Booking Form</strong> — Dynamic form
-                                    with date validation, room-type selection &amp; responsive design.</li>
-                                <li>🎬 <strong style="color:var(--text)">Movie Listing &amp; Rating UI</strong> —
-                                    Grid-based movie browser with star-rating system &amp; interactive hover
-                                    details.</li>
-                                <li>🛍️ <strong style="color:var(--text)">Online Store Homepage</strong> —
-                                    Categorized product cards with filter &amp; sort functionality for a modern
-                                    e-commerce UI.</li>
-                                <li>💰 <strong style="color:var(--text)">Personal Finance Tracker</strong> —
-                                    Dashboard web app with expense management, budget tracking, chart visualizations
-                                    &amp; LocalStorage persistence.</li>
-                                <li>✈️ <strong style="color:var(--text)">Travel Agency Website</strong> — 5-page
-                                    responsive website with destination listings, package pricing, image gallery
-                                    &amp; validated contact form.</li>
+                        <div class="tl-title">Software Developer Trainee (Full Stack) — SPCL Infotech Services Pvt. Ltd., Pune · Remote<span class="tl-cert-badge" title="View certificate">🏅 Certificate</span></div>
+                        <div class="tl-desc">
+                            <ul style="margin-left:16px;line-height:1.9;color:inherit;">
+                                <li>Built <strong style="color:var(--text)">3 full stack web apps</strong>: a hotel booking system, a movie rating site and an online store homepage.</li>
+                                <li>Used React and Tailwind CSS for the screens, and PostgreSQL to save and load data.</li>
+                                <li>Added form checks, search filters and a star-rating feature so users could find and review items easily.</li>
+                                <li>Made every page work well on mobile and desktop.</li>
+                                <li>Kept all code on GitHub and put the apps live on Netlify and Vercel.</li>
                             </ul>
-                        </div>
-                    </div>
-                    <div class="tl-item reveal" data-exp-label="Search Point" data-exp-link="Certificates/search point internship certificate.pdf" data-exp-footer="Certificate · Frontend Developer Intern">
-                        <div class="tl-track"><div class="tl-progress"></div></div>
-                        <div class="tl-year">FEB 2026 — MAR 2026</div>
-                        <div class="tl-title">Frontend Developer Intern — Search Point<span class="tl-cert-badge" title="View certificate">🏅 Certificate</span></div>
-                        <div class="tl-desc">Built responsive UIs, improved user experience, and integrated APIs
-                            into the platform during a verified 38-day internship. Delivered <strong
-                                style="color:var(--text)">3 feature-complete UI modules</strong> across key product pages.
-                            Issued a Verified Achievement Record on completion.
                         </div>
                     </div>
                     <div class="tl-item reveal" data-exp-label="Hacktoberfest 2023" data-exp-footer="Open-source contributions">
@@ -1986,16 +1920,13 @@
                         <div class="exp-slide exp-slide-cert active">
                             <img src="Certificates/SPCL.png" alt="SPCL Infotech training certificate" loading="lazy" />
                         </div>
-                        <div class="exp-slide exp-slide-cert">
-                            <iframe data-src="Certificates/search%20point%20internship%20certificate.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" title="Search Point internship certificate" loading="lazy"></iframe>
-                        </div>
                         <div class="exp-slide exp-slide-card">
                             <div class="exp-slide-card-icon">🎃</div>
                             <div class="exp-slide-card-title">Hacktoberfest 2023</div>
                             <div class="exp-slide-card-sub">Contributed to multiple open-source<br>projects worldwide.</div>
                         </div>
                     </div>
-                    <div class="exp-cert-footer" id="exp-cert-footer">Certificate · Full Stack Web Developer Trainee</div>
+                    <div class="exp-cert-footer" id="exp-cert-footer">Certificate · Software Developer Trainee (Full Stack)</div>
                 </div>
             </div>
         </div>
@@ -2007,25 +1938,11 @@
             <div class="section-label reveal">Education</div>
             <h2 class="section-title reveal">Academic Background</h2>
             <p class="section-sub reveal" style="margin-bottom:44px">The foundation behind the code.</p>
-            <div class="timeline">
-                <div class="tl-item reveal">
-                    <div class="tl-year">2026 — PRESENT</div>
-                    <div class="tl-title">Master of Computer Applications (MCA)</div>
-                    <div class="tl-desc">Indira Gandhi National Open University (IGNOU) · Pursuing.</div>
-                </div>
-                <div class="tl-item reveal">
-                    <div class="tl-year">03/2023 — 06/2026</div>
-                    <div class="tl-title">Bachelor of Science</div>
-                    <div class="tl-desc">Sant Gadge Baba Amravati University · Buldhana, Maharashtra, India.
-                        Focused on programming languages, web technologies, and software engineering
-                        fundamentals.</div>
-                </div>
-                <div class="tl-item reveal">
-                    <div class="tl-year">03/2022 — 03/2023</div>
-                    <div class="tl-title">HSC — Higher Secondary Certificate</div>
-                    <div class="tl-desc">Maharashtra State Board of Secondary &amp; Higher Secondary Education (MSBSHSE) · Maharashtra, India.</div>
-                </div>
-            </div>
+            <div class="edu-table-wrap reveal"><table class="edu-table"><thead><tr><th>Degree</th><th>Institution</th><th>Score</th><th>Year</th></tr></thead><tbody>
+<tr><td data-label="Degree">MCA (Master of Computer Applications)</td><td data-label="Institution">IGNOU, New Delhi</td><td data-label="Score">Pursuing</td><td data-label="Year">Jul 2026 – Jul 2028</td></tr>
+<tr><td data-label="Degree">B.Sc. Computer Science</td><td data-label="Institution">Sant Gadge Baba Amravati University</td><td data-label="Score">8.78 CGPA</td><td data-label="Year">Jul 2023 – Jun 2026</td></tr>
+<tr><td data-label="Degree">HSC (Class 12, Science)</td><td data-label="Institution">Sau Mayatai Thakre English School &amp; Jr College, Maharashtra State Board</td><td data-label="Score">90.67%</td><td data-label="Year">Mar 2022 – Mar 2023</td></tr>
+</tbody></table></div>
         </div>
     </section>
 
@@ -2265,7 +2182,7 @@
         })();
 
         // ── Typing Animation (starts once hero is revealed) ──
-        const words = ['React.js', 'Node.js', 'Spring Boot', 'Electron.js', 'PostgreSQL', 'Docker'];
+        const words = ['React.js', 'Node.js', 'TypeScript', 'Electron.js', 'PostgreSQL', 'Docker'];
         const el = document.getElementById('typing-text');
         function startTyping() {
             let wi = 0, ci = 0, deleting = false;
